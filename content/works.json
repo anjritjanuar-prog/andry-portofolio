@@ -1,0 +1,104 @@
+[
+  {
+    "id": "bener-bareng-zine",
+    "number": "01",
+    "title": "Bener Bareng Zine",
+    "client": "Jangan Kolektif",
+    "roles": [
+      "Editorial",
+      "Art Direction",
+      "Layout"
+    ],
+    "year": "2026",
+    "image": "/project/project-1.png",
+    "gallery": [
+      "/project/project-1.png"
+    ],
+    "summary": "A printed/editorial energy system with zine logic, rhythm, and visual noise."
+  },
+  {
+    "id": "dalem-bhumi",
+    "number": "02",
+    "title": "Dalem Bhumi",
+    "client": "Dalem Bhumi",
+    "roles": [
+      "Brand Identity",
+      "Visual System",
+      "Logo"
+    ],
+    "year": "2025",
+    "image": "/project/project-2.png",
+    "gallery": [
+      "/project/project-2.png"
+    ],
+    "summary": "Identity direction for a brand world that needs warmth, structure, and recall."
+  },
+  {
+    "id": "patchy",
+    "number": "03",
+    "title": "Patchy",
+    "client": "Patchy",
+    "roles": [
+      "Brand Identity",
+      "Packaging",
+      "Merch"
+    ],
+    "year": "2025",
+    "image": "/project/project-3.png",
+    "gallery": [
+      "/project/project-3.png"
+    ],
+    "summary": "A playful brand system moving between product, packaging, and character-led visuals."
+  },
+  {
+    "id": "pappilo",
+    "number": "04",
+    "title": "Pappilo",
+    "client": "Pappilo",
+    "roles": [
+      "Hospitality",
+      "Visual Identity",
+      "Direction"
+    ],
+    "year": "2024",
+    "image": "/project/project-4.png",
+    "gallery": [
+      "/project/project-4.png"
+    ],
+    "summary": "Hospitality identity with a compact visual language for place, mood, and memory."
+  },
+  {
+    "id": "new-project-1782226264314",
+    "number": "05",
+    "title": "DALEM BHUMI",
+    "client": "Dassein, Branding Identity",
+    "roles": [
+      "Visual Design"
+    ],
+    "year": "2026",
+    "image": "/project/1782226293180-1-artboard-13.png",
+    "gallery": [
+      "/project/1782226293180-1-artboard-13.png",
+      "/project/1782226293180-2-artboard-27.png",
+      "/project/1782226293180-3-artboard-28.png",
+      "/project/1782226293181-4-artboard-29.png",
+      "/project/1782226293181-5-artboard-30.png",
+      "/project/1782226293181-6-artboard-31.png",
+      "/project/1782226293182-7-artboard-32.png",
+      "/project/1782226293182-8-artboard-33.png",
+      "/project/1782226293182-9-artboard-34.png",
+      "/project/1782226293182-10-artboard-35.png",
+      "/project/1782226293182-11-artboard-36.png",
+      "/project/1782226293182-12-artboard-37.png",
+      "/project/1782226293182-13-artboard-38.png",
+      "/project/1782226293183-14-artboard-39.png",
+      "/project/1782226293183-15-artboard-40.png",
+      "/project/1782226293183-16-artboard-41.png",
+      "/project/1782226293184-17-artboard-42.png",
+      "/project/1782226293184-18-artboard-43.png",
+      "/project/1782226293184-19-artboard-44.png",
+      "/project/1782226293184-20-artboard-45.png"
+    ],
+    "summary": ""
+  }
+]
